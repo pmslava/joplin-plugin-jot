@@ -3136,7 +3136,7 @@ async function main() {
     })
 
     // ---------------------------------------------------------------- 0.2.3: the form keeps its shape, and a busy phone waits less
-    // Slava's timings from the Pixel (2026-10-14): idle 1.32 s (Joplin's dialog webview 1.21 s of it), right after a sync 10.23 s (the note read at
+    // The owner's timings from a phone (2026-10-14): idle 1.32 s (Joplin's dialog webview 1.21 s of it), right after a sync 10.23 s (the note read at
     // the tap 7.33 s), during a sync 21.25 s (the lists 12.22 s, the dialog's build 4.68 s); Jot's own start 26.6 s; and the first form changed size
     // and shape while he was typing in it, because Joplin measures the dialog from the markup before the stylesheet and the script arrive.
     await check('first paint: every form, create and edit, starts with its stylesheet in its own markup (form.css minified: every rule, no comment, no "</"), so Joplin\'s first measurement is the final layout', async () => {

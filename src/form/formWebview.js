@@ -967,7 +967,7 @@ function showJotTiming(){
 /** showJotForm ***********************************************************************************************************************************
  * Joplin mobile shows the dialog's page as soon as it has loaded, in a dialog still at its largest and nearly transparent (opacity 0.1 until its    *
  * first measurement comes back, PluginDialogWebView.tsx; the webview does not fade with it), so for up to a second the form floated over the note  *
- * with no background, at the top of the screen, then jumped into its centred, opaque dialog (Slava's Pixel, 2026-10-14). So on mobile the form     *
+ * with no background, at the top of the screen, then jumped into its centred, opaque dialog (the owner's phone, 2026-10-14). So on mobile the form     *
  * starts transparent (form.css: .jot-form.-mobile without -shown), its layout kept for Joplin to measure, and is shown here once Joplin has sized   *
  * the dialog to it: the page is then as wide and as tall as the form (or shorter, a form taller than the screen), or its width has changed at all  *
  * (a keyboard changes only the height). Checked when the form is set up and at every resize. form.css shows it after 6 s regardless, should this   *
